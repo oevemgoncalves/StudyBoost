@@ -1,4 +1,4 @@
-// cadastro.js
+  // cadastro.js
 import { auth } from "../../firebase-config.js";
 import { createUserWithEmailAndPassword, updateProfile } from "https://www.gstatic.com/firebasejs/11.8.0/firebase-auth.js";
 
